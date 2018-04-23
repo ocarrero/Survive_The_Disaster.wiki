@@ -4,7 +4,7 @@
 <p>The purpose of the website is to provide people dealing with the threat or the aftermath of a natural disaster information and methods to sustain their lives until help can arrive.</p>
 
 <h2>Basic Assumptions Made About People and Natural Disasters<h2>
-<p>We make a few basic assumptions about the conditions before and after a natural disaster:</p>
+<p>We make a few basic assumptions about the conditions people face before and after a natural disaster:</p>
 <ul>
 <li>Electrical power is unavailable/unreliable</li>
 <li>Fuel is scare or unattainable</li>
