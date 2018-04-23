@@ -1,4 +1,7 @@
 <h1>Welcome to the Survive_The_Disaster wiki!</h1>
+[www.survivethedisaster.org](http://www.survivethedisaster.org)
+***
+
 
 <p>The purpose of the website is to provide people dealing with the threat or the aftermath of a natural disaster information and methods to sustain their lives until help can arrive.</p>
 
