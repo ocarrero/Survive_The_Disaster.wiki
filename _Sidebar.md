@@ -1,3 +1,2 @@
 # Overview
-***
-[Home](https://github.com/ocarrero/Survive_The_Disaster/wiki)
+## [Home](https://github.com/ocarrero/Survive_The_Disaster/wiki)
