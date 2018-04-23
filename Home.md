@@ -1,5 +1,5 @@
 <h1>Welcome to the Survive_The_Disaster wiki!</h1>
-[www.survivethedisaster.org](http://www.survivethedisaster.org)
+[www.survivethedisaster.org](www.survivethedisaster.org)
 ***
 
 
